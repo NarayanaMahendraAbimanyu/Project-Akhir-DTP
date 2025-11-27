@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header-index">
+        <h1>Pokedex Eksplorer</h1>
+    </header>
+    <div class="page-1">
+        <h3>Selamat Datang di</h3>
+        <h1>Pokedex Eksplorer</h1>
+        <p>Temukan berbagai tipe, ability, serta statistik Pokemon.</p>
+        <a href="#page-3">Cari Pokemon →</a>
+    </div>
+    <div class="page-2">
+        <h1>Pokemon ter Populer</h1>
+        <div class="pokemon-populer">
+            <div class="pokemon">
+                <img src="/Project-ISA/assets/images/Pikachu.png" alt="pikachu">
+                <h4>1. Pikachu</h4>
+                <p>Menjadi maskot resmi Pokémon dan selalu muncul di anime, game, serta media promosi sehingga mudah dikenali, ditambah desainnya yang sederhana, imut, dan emosional membuatnya disukai lintas usia dan budaya.</p>
+            </div>
+            <div class="pokemon">
+                <img src="/Project-ISA/assets/images/Mewtwo.png" alt="mewtwo">
+                <h4>2. Mewtwo</h4>
+                <p>Populer karena memiliki cerita yang dalam dan filosofis sebagai hasil eksperimen genetika yang kuat dan misterius, sehingga memberi kesan lebih serius dan ikonik dibanding Pokémon lain.</p>
+            </div>
+            <div class="pokemon">
+                <img src="/Project-ISA/assets/images/Charizard.png" alt="charizard">
+                <h4>3. Charizard</h4>
+                <p>Disukai karena tampilannya yang gagah mirip naga, kekuatan tempurnya yang tinggi, sering muncul di anime, kartu langka, dan game kompetitif, menjadikannya simbol “keren dan kuat” di dunia Pokémon.</p>
+            </div>
+        </div>
+    </div>
+    <div id="page-3" class="page-3">
+        <h1>All Pokemon</h1>
+        <input type="text" id="searchBar" placeholder="Cari Pokemon.....">
+        <div id="pokemon-list" class="pokemon-container"></div>
+    </div>
+    <footer>
+        <p>Data Pokemon diambil dari PokéAPI</p>
+        <p>Website ini dibuat untuk keperluan pembelajaran dan latihan proyek API</p>
+        <p>&copy; 2025 Pokedex Project</p>
+    </footer>
+    <script src="/Project-ISA/javascript/index.js"></script>
+</body>
+</html>

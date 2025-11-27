@@ -1,0 +1,27 @@
+const params = new URLSearchParams(window.location.search);
+const id = params.get("id");
+const section = document.getElementById("pokemon-detail");
+
+async function loadDetail() {
+  try {
+    const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`);
+    const data = await res.json();
+
+    section.innerHTML = `
+      <img src="${data.sprites.other['official-artwork'].front_default}">
+      <h2>${data.name.toUpperCase()}</h2>
+      
+      <h3>Type : </h3>
+      <p>${data.types.map(t => t.type.name).join(", ")}</p>
+      <h3>Ability : </h3>
+      <p>${data.abilities.map(a => a.ability.name).join(", ")}</p>
+      </div>
+      <h3>Statistics :</h3>
+      ${data.stats.map(s => `<p>${s.stat.name}: ${s.base_stat}</p>`).join("")}
+    `;
+  } catch (error) {
+    section.innerHTML = "<p>Gagal memuat detail.</p>";
+  }
+}
+
+loadDetail();
